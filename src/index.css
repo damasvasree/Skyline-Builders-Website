@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-soft-gold: #E5C76B;
+  --color-charcoal: #1A1A1A;
+  --color-off-white: #F9F7F2;
+  --color-luxury-gray: #4A4A4A;
+  --color-accent-gold: #B8860B;
+  
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-off-white text-charcoal font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-charcoal;
+  }
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #1A1A1A 0%, #333333 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-shadow {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+}
+
+.luxury-border {
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.section-transition {
+  @apply transition-all duration-1000 ease-in-out;
+}
+
+.hover-lift {
+  @apply transition-transform duration-500 hover:-translate-y-2;
+}
